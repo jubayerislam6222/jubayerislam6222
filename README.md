@@ -1,14 +1,14 @@
-# Hi, I'm Md Jubayer Islam 👋
+# Hi, I'm Jubayer Islam 👋
 
 ### E-Commerce Operations | Order Processing | Customer Support | Sales Operations
 
-I am an E-Commerce Operations and Sales professional with hands-on experience in order processing, order fulfillment, courier coordination, customer service, sales operations, and day-to-day business support.
+I'm an E-Commerce Operations and Sales professional with hands-on experience in order processing, order fulfillment, courier coordination, customer service, sales operations, and day-to-day business support.
 
 ## 👨‍💼 About Me
 
 I currently work as a Sales Executive at Arabian Store, where I support sales activities, e-commerce operations, customer communication, order processing, fulfillment, and delivery coordination.
 
-I am interested in building my career in:
+I'm interested in building my career in:
 
 - E-Commerce Operations
 - Order Management
@@ -64,7 +64,7 @@ To build a strong career in E-Commerce, Sales, Customer Support, and Business Op
 
 ## 🤝 Let's Connect
 
-- **LinkedIn:** [Md Jubayer Islam](https://www.linkedin.com/in/md-jubayer-0347a0377/)
+- **LinkedIn:** [Jubayer Islam](https://www.linkedin.com/in/md-jubayer-0347a0377/)
 - **Freelancer:** [My Freelancer Profile](https://www.freelancer.com/u/Jubayer6222)
 
 ---
